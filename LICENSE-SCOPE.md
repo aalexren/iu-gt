@@ -1,0 +1,3 @@
+# MITNC-1.0 scope
+
+The repository's `LICENSE` applies only to original implementations independently authored by Artem Chernitsa in `practice_test_01/ArtemChernitsa.py`, `practice_test_02/Snowball Battle/src/gametheory/snowball/students2022/ArtemChernitsaCode.java`, and `practice_test_02/Snowball Battle/src/gametheory/snowball/students2022/ArtemChernitsaTesting.java`. It excludes course prompts and materials, other starter/framework code, reports and bundled LaTeX classes (including `IEEEtran.cls` and `CSUniSchoolLabReport.cls`), data, and third-party or upstream content. Existing MIT permissions for prior versions are not revoked.
